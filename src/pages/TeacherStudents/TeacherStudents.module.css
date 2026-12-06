@@ -1,0 +1,141 @@
+.root {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(16px, 3vw, 32px);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.pageTitle {
+  margin: 0;
+  color: #111827;
+  font-size: clamp(1.5rem, 4vw, 1.75rem) !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em !important;
+}
+
+.courseStrip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filterCount {
+  min-width: 22px;
+  height: 22px;
+  margin-left: 8px;
+  padding: 0 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.08);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.courseBanner {
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-left: 4px solid;
+  border-radius: 14px !important;
+}
+
+.bannerCode {
+  margin: 0 !important;
+  font-size: 0.75rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.08em !important;
+}
+
+.bannerName {
+  margin-top: 2px !important;
+  color: #111827;
+  font-weight: 700 !important;
+}
+
+.tableCard {
+  border: 1px solid #f1f5f9;
+  border-radius: 16px !important;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06) !important;
+}
+
+.studentCell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.studentName {
+  color: #111827;
+  font-size: 0.9rem !important;
+  font-weight: 700 !important;
+}
+
+.courseChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.attendanceCell {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.loadingState,
+.emptyState {
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.emptyTitle {
+  color: #374151;
+  font-size: 1.05rem !important;
+  font-weight: 700 !important;
+}
+
+.pagination {
+  align-self: center;
+}
+
+@media (max-width: 600px) {
+  .root {
+    gap: 18px;
+  }
+
+  .courseStrip {
+    margin-inline: -16px;
+    padding-inline: 16px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+
+  .courseBanner {
+    padding: 12px;
+    flex-wrap: wrap;
+  }
+
+  .courseBanner > :last-child {
+    margin-left: 0 !important;
+  }
+}

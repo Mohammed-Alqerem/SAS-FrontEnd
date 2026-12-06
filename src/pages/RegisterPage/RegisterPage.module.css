@@ -1,0 +1,110 @@
+.root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-background, #f7f9fb);
+  padding: var(--spacing-sm, 16px);
+}
+
+.column {
+  width: 100%;
+  max-width: 480px; 
+}
+
+.brand {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.brandIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-xl, 1rem);
+  background-color: #1565c0;
+  margin-bottom: 16px;
+  box-shadow: 0 8px 24px rgba(21, 101, 192, 0.28);
+}
+
+.card {
+  border-radius: var(--radius-xl, 1rem) !important;
+  box-shadow: 0 8px 32px rgba(30, 41, 59, 0.1) !important;
+  border: 1px solid var(--color-outline-variant, #c5c6cd);
+  overflow: hidden;
+}
+
+.roleNotice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background-color: rgba(21, 101, 192, 0.06);
+  border: 1px solid rgba(21, 101, 192, 0.15);
+  border-radius: var(--radius-md, 0.5rem);
+  margin-bottom: 24px;
+}
+
+.roleIcon {
+  color: #1565c0;
+  font-size: 18px !important;
+  flex-shrink: 0;
+}
+
+.roleText {
+  font-size: var(--font-size-body-sm, 14px) !important;
+  color: #1565c0 !important;
+  font-weight: 500 !important;
+  line-height: 1.4 !important;
+}
+
+.strengthBar {
+  height: 4px;
+  border-radius: var(--radius-full, 9999px);
+  transition: width var(--transition-std, 300ms ease),
+              background-color var(--transition-std, 300ms ease);
+}
+
+.inputIcon {
+  color: var(--color-outline, #75777d);
+  font-size: 20px !important;
+}
+
+.submitArrow {
+  font-size: 18px !important;
+  transition: transform var(--transition-fast, 200ms ease) !important;
+}
+
+.submitBtn:hover .submitArrow,
+.submitBtn:focus-visible .submitArrow {
+  transform: translateX(4px);
+}
+
+.trustBar {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.trustBadges {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.trustBadge {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--color-on-surface-variant, #45474c);
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.trustBadgeIcon {
+  font-size: 16px !important;
+}

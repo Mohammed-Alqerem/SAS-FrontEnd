@@ -1,0 +1,180 @@
+export const teacherProfileStyles = Object.freeze({
+  root: {
+    width: '100%',
+    maxWidth: '75rem',
+    mx: 'auto',
+    p: { xs: 2, md: 3 },
+    display: 'flex',
+    flexDirection: 'column',
+    gap: 3,
+  },
+  pageTitle: {
+    color: 'text.primary',
+    fontWeight: 800,
+    letterSpacing: '-0.5px',
+  },
+  heroCard: {
+    overflow: 'hidden',
+  },
+  heroBanner: {
+    height: { xs: 92, sm: 120 },
+  },
+  heroBody: {
+    px: { xs: 2, sm: 4 },
+    pb: 3,
+    display: 'flex',
+    alignItems: 'flex-end',
+    flexWrap: 'wrap',
+    gap: 2.5,
+  },
+  heroIdentity: {
+    flex: 1,
+    minWidth: 0,
+    pt: 1,
+  },
+  profileEditButton: {
+    width: { xs: '100%', sm: 'auto' },
+    minHeight: 44,
+    alignSelf: { xs: 'stretch', sm: 'center' },
+  },
+  avatarWrapper: {
+    position: 'relative',
+    mt: '-48px',
+    flexShrink: 0,
+  },
+  avatarRing: {
+    width: 104,
+    height: 104,
+    p: 0.5,
+    borderRadius: '50%',
+    boxShadow: '0 4px 16px rgba(19, 127, 236, 0.28)',
+  },
+  onlineIndicator: {
+    position: 'absolute',
+    right: 7,
+    bottom: 7,
+    width: 17,
+    height: 17,
+    borderRadius: '50%',
+    backgroundColor: 'success.main',
+    border: '3px solid #fff',
+  },
+  statisticsGrid: {
+    display: 'grid',
+    gridTemplateColumns: {
+      xs: '1fr',
+      sm: 'repeat(3, minmax(0, 1fr))',
+    },
+    gap: 2,
+  },
+  statisticCard: {
+    p: 2.5,
+    display: 'flex',
+    alignItems: 'center',
+    gap: 2,
+  },
+  statisticIcon: {
+    width: 46,
+    height: 46,
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'center',
+    flexShrink: 0,
+    borderRadius: 2.5,
+  },
+  informationGrid: {
+    display: 'grid',
+    gridTemplateColumns: {
+      xs: '1fr',
+      md: 'minmax(0, 1fr) minmax(0, 1fr)',
+    },
+    gap: 2,
+  },
+  contentCard: {
+    p: { xs: 2, sm: 3 },
+  },
+  cardHeader: {
+    display: 'flex',
+    alignItems: 'center',
+    gap: 1,
+    mb: 2.5,
+  },
+  contactList: {
+    display: 'flex',
+    flexDirection: 'column',
+    gap: 1.75,
+  },
+  contactRow: {
+    display: 'flex',
+    alignItems: 'flex-start',
+    gap: 1.5,
+  },
+  contactIcon: {
+    width: 34,
+    height: 34,
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'center',
+    flexShrink: 0,
+    borderRadius: 2,
+    backgroundColor: 'primary.light',
+    color: 'primary.dark',
+  },
+  expertiseCard: {
+    gridColumn: { md: '1 / -1' },
+  },
+  expertiseList: {
+    display: 'flex',
+    flexWrap: 'wrap',
+    gap: 1,
+  },
+  loadingState: {
+    minHeight: 420,
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  dialogForm: {
+    minHeight: 0,
+    display: 'flex',
+    flexDirection: 'column',
+  },
+  dialogTitle: {
+    display: 'flex',
+    alignItems: 'flex-start',
+    justifyContent: 'space-between',
+    gap: 2,
+    pr: 1.5,
+  },
+  dialogCloseButton: {
+    minWidth: 44,
+    minHeight: 44,
+    flexShrink: 0,
+  },
+  dialogContent: {
+    display: 'flex',
+    flexDirection: 'column',
+    gap: 3,
+    p: { xs: 2, sm: 3 },
+  },
+  dialogSection: {
+    display: 'flex',
+    flexDirection: 'column',
+    gap: 1.5,
+  },
+  dialogGrid: {
+    display: 'grid',
+    gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, minmax(0, 1fr))' },
+    gap: 2,
+  },
+  dialogFullWidthField: {
+    gridColumn: { sm: '1 / -1' },
+  },
+  dialogActions: {
+    p: { xs: 2, sm: 2.5 },
+    gap: 1,
+    '& .MuiButton-root': {
+      minHeight: 44,
+    },
+  },
+});

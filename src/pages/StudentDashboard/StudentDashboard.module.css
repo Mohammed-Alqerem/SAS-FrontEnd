@@ -1,0 +1,105 @@
+.root {
+  padding: 0.5rem 0;
+}
+
+.welcomeCard {
+  background: linear-gradient(135deg, #1565C0 0%, #1976D2 60%, #00897B 100%) !important;
+  border-radius: 16px !important;
+  margin-bottom: 1.5rem;
+}
+
+.welcomeContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1.75rem !important;
+}
+
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 600px) {
+  .statsRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+.statCard {
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 14px !important;
+}
+
+.statContent {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem !important;
+}
+
+.statIcon {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 1.25rem;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tableCard {
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 14px !important;
+}
+
+.attendanceCard {
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 14px !important;
+}
+
+.donutWrap {
+  display: flex;
+  justify-content: center;
+  padding: 1rem 0;
+}
+
+.donut {
+  width: 150px;
+  height: 150px;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.legendDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}

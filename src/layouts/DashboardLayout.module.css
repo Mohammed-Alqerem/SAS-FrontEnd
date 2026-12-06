@@ -1,0 +1,89 @@
+.root {
+  display: flex;
+  min-height: 100vh;
+  background: #F8FAFC;
+}
+
+.appBar {
+  background: #ffffff !important;
+  border-bottom: 1px solid #e2e8f0;
+  color: inherit;
+}
+
+.main {
+  flex: 1;
+  padding: 1.5rem;
+  overflow-x: hidden;
+}
+
+@media (max-width: 899px) {
+  .main {
+    padding: 1rem;
+  }
+}
+
+.drawerInner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #ffffff;
+}
+
+.drawerBrand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.25rem 1rem 1rem;
+}
+
+.brandIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #1565C0, #1976D2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.navBtn {
+  border-radius: 10px !important;
+  margin: 2px 4px !important;
+  color: #475569;
+  transition: background 0.15s, color 0.15s;
+}
+
+.navBtn:hover {
+  background: #f1f5f9 !important;
+  color: #1565C0;
+}
+
+.navBtnActive {
+  background: #EFF6FF !important;
+  color: #1565C0 !important;
+  font-weight: 600;
+}
+
+.navBtnActive .MuiListItemIcon-root {
+  color: #1565C0;
+}
+
+.drawerUser {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+}
+
+.userAvatar {
+  background: linear-gradient(135deg, #1565C0, #00897B) !important;
+  width: 36px !important;
+  height: 36px !important;
+  font-size: 0.8rem !important;
+  flex-shrink: 0;
+}
+
+.topBarAvatar {
+  background: linear-gradient(135deg, #1565C0, #00897B) !important;
+}
